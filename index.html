@@ -164,7 +164,7 @@ code{display:block;font-family:'JetBrains Mono',monospace;font-size:12px;color:v
 @media(max-width:700px){.sidebar{display:none}#searchInput{width:180px}}
 </style>
 </head>
-<body>
+<body data-os-module=\"KB\">
 
 
 <header class="topbar">
@@ -3257,6 +3257,7 @@ ${escalate}
 ${stepsHtml}
 <div class="p-footer"><span>IT Knowledge Base // Aayush</span><span>Printed: ${dateStr}</span></div>
 <script>window.onload=function(){window.print();}<\/script>
+<script defer src="os-shell.js"></script>
 </body></html>`);
   pw.document.close();
 }
